@@ -1,0 +1,9 @@
+{
+	"name": "databricks-course-with-adf-bymg",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "943ae0ac-c668-4d68-911a-665aa0c5eb17",
+		"tenantId": "8ed0a7e2-32cf-4563-a939-0d5bf10044a5"
+	}
+}
